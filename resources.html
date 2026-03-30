@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources — EAMES J | Curated Video Gear & Creator Tools</title>
+  <meta name="description" content="Curated video equipment, audio gear, and creator tools. Personally tested by Eames J. Honest recommendations with Amazon affiliate links.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .affiliate-notice {
+      text-align: center;
+      padding: 1rem 2rem;
+      background: var(--dark-accent);
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      letter-spacing: 0.05em;
+    }
+    .product-grid { margin-top: 2rem; }
+    .product-card .card-body { display: flex; flex-direction: column; }
+    .product-card .btn {
+      margin-top: auto;
+      text-align: center;
+      width: 100%;
+      margin-top: 1.2rem;
+    }
+    .product-rating {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--accent);
+    }
+    .product-rating span {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+    .category-header {
+      margin-top: 4rem;
+      margin-bottom: 2rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+    }
+    .category-header h3 {
+      color: var(--text-dark);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav scrolled" id="nav">
+    <a href="index.html" class="nav-logo"><img src="images/logo-alabaster.png" alt="Eames J"></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="content.html">Content</a></li>
+      <li><a href="resources.html" class="active">Resources</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="hero page-hero">
+    <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=1920&q=80');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tagline">Curated Gear</span>
+      <h1>The Resources</h1>
+      <p>Every piece of gear here has been personally tested. These are the tools I actually use to create — cameras, audio, lighting, and everything in between.</p>
+    </div>
+  </section>
+
+  <!-- Affiliate Disclosure -->
+  <div class="affiliate-notice">
+    Disclosure: Some links on this page are affiliate links. I earn a small commission if you purchase through them — at no extra cost to you. I only recommend gear I personally use and trust.
+  </div>
+
+  <!-- Filters -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="filters fade-in">
+        <button class="filter-btn active" data-filter="all">All Gear</button>
+        <button class="filter-btn" data-filter="cameras">Cameras</button>
+        <button class="filter-btn" data-filter="audio">Audio</button>
+        <button class="filter-btn" data-filter="lighting">Lighting</button>
+        <button class="filter-btn" data-filter="stabilizers">Stabilizers</button>
+        <button class="filter-btn" data-filter="accessories">Accessories</button>
+      </div>
+
+      <!-- Cameras -->
+      <div class="category-header fade-in" data-category="cameras">
+        <h3>Cameras</h3>
+      </div>
+      <div class="grid-3 product-grid fade-in" data-category="cameras">
+        <div class="card product-card" data-type="cameras">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1606986628253-e0ce5c5094ec?w=600&q=80');">
+            <span class="product-badge">Top Pick</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Camera Body</span>
+            <h4>Sony A7 IV</h4>
+            <p>The ultimate hybrid for video and photo. 4K 60fps, incredible autofocus, and amazing low-light performance. My daily driver.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>My go-to camera</span></div>
+            <div class="card-price">$2,498</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+        <div class="card product-card" data-type="cameras">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?w=600&q=80');"></div>
+          <div class="card-body">
+            <span class="card-tag">Camera Body</span>
+            <h4>Sony ZV-E10 II</h4>
+            <p>Best entry-level creator camera on the market. Compact, great video quality, and a flip screen for vlogging. Perfect starter.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>Best value pick</span></div>
+            <div class="card-price">$899</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+        <div class="card product-card" data-type="cameras">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1516724562728-afc824a36e84?w=600&q=80');"></div>
+          <div class="card-body">
+            <span class="card-tag">Cinema Camera</span>
+            <h4>Blackmagic Pocket 6K G2</h4>
+            <p>When you want that true cinema look. Incredible color science, ProRes RAW, and a Super 35 sensor at an unreal price point.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>Cinema on a budget</span></div>
+            <div class="card-price">$1,995</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Audio -->
+      <div class="category-header fade-in" data-category="audio">
+        <h3>Audio</h3>
+      </div>
+      <div class="grid-3 product-grid fade-in" data-category="audio">
+        <div class="card product-card" data-type="audio">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1598653222000-6b7b7a552625?w=600&q=80');">
+            <span class="product-badge">Top Pick</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Wireless Mic</span>
+            <h4>Rode Wireless GO II</h4>
+            <p>Dual channel wireless that just works. Compact, reliable, and the internal recording is a lifesaver as backup.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>Never leave without it</span></div>
+            <div class="card-price">$299</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+        <div class="card product-card" data-type="audio">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=600&q=80');"></div>
+          <div class="card-body">
+            <span class="card-tag">Shotgun Mic</span>
+            <h4>Rode NTG5</h4>
+            <p>Broadcast-quality shotgun mic. Lightweight, natural sound, and built to last. The gold standard for on-camera audio.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>Pro-level audio</span></div>
+            <div class="card-price">$499</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+        <div class="card product-card" data-type="audio">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&q=80');"></div>
+          <div class="card-body">
+            <span class="card-tag">Headphones</span>
+            <h4>Sony WH-1000XM5</h4>
+            <p>Essential for editing. Best noise cancellation on the market, comfortable for long sessions, and the sound profile is flat enough for mixing.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>Edit in peace</span></div>
+            <div class="card-price">$348</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lighting -->
+      <div class="category-header fade-in" data-category="lighting">
+        <h3>Lighting</h3>
+      </div>
+      <div class="grid-3 product-grid fade-in" data-category="lighting">
+        <div class="card product-card" data-type="lighting">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1589903308904-1010c2294adc?w=600&q=80');">
+            <span class="product-badge">Top Pick</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">LED Panel</span>
+            <h4>Aputure 60x S</h4>
+            <p>Compact but powerful LED with a Bowens mount. Great color accuracy and a built-in softbox option. My key light for interviews.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>Perfect key light</span></div>
+            <div class="card-price">$349</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+        <div class="card product-card" data-type="lighting">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&q=80');"></div>
+          <div class="card-body">
+            <span class="card-tag">RGB Tube</span>
+            <h4>Nanlite PavoTube II 6C</h4>
+            <p>Portable RGB tube light for creative accent lighting. Magnetic mount, USB-C charging, and endless color options for moody setups.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>Vibe machine</span></div>
+            <div class="card-price">$79</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+        <div class="card product-card" data-type="lighting">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1532619187608-e5375cab36aa?w=600&q=80');"></div>
+          <div class="card-body">
+            <span class="card-tag">Practical Light</span>
+            <h4>Philips Hue Starter Kit</h4>
+            <p>Smart bulbs for practical lighting in your studio or set. Control color and brightness from your phone. Underrated production tool.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>Set the mood</span></div>
+            <div class="card-price">$134</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stabilizers -->
+      <div class="category-header fade-in" data-category="stabilizers">
+        <h3>Stabilizers & Support</h3>
+      </div>
+      <div class="grid-3 product-grid fade-in" data-category="stabilizers">
+        <div class="card product-card" data-type="stabilizers">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1625842268584-8f3296236761?w=600&q=80');">
+            <span class="product-badge">Top Pick</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Gimbal</span>
+            <h4>DJI RS 3</h4>
+            <p>Smooth, reliable, and handles full-frame setups with ease. The automated axis locks and OLED screen make setup a breeze.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>Buttery smooth</span></div>
+            <div class="card-price">$449</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+        <div class="card product-card" data-type="stabilizers">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1617802690992-15d93263d3a9?w=600&q=80');"></div>
+          <div class="card-body">
+            <span class="card-tag">Tripod</span>
+            <h4>Manfrotto Befree Advanced</h4>
+            <p>Travel-friendly carbon fiber tripod that's sturdy enough for interviews and light enough for run-and-gun. Great ball head included.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>Travel essential</span></div>
+            <div class="card-price">$299</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+        <div class="card product-card" data-type="stabilizers">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&q=80');"></div>
+          <div class="card-body">
+            <span class="card-tag">Slider</span>
+            <h4>Rhino ROV Slider</h4>
+            <p>Motorized slider for buttery smooth tracking shots. App-controlled with programmable moves. Takes B-roll to another level.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>B-roll game changer</span></div>
+            <div class="card-price">$595</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Accessories -->
+      <div class="category-header fade-in" data-category="accessories">
+        <h3>Accessories</h3>
+      </div>
+      <div class="grid-3 product-grid fade-in" data-category="accessories">
+        <div class="card product-card" data-type="accessories">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=600&q=80');"></div>
+          <div class="card-body">
+            <span class="card-tag">Storage</span>
+            <h4>Samsung T7 Shield SSD (2TB)</h4>
+            <p>Fast, rugged external SSD for field work. Drop-proof and water-resistant. Transfer speeds up to 1,050MB/s.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>Never lose footage</span></div>
+            <div class="card-price">$159</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+        <div class="card product-card" data-type="accessories">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1563203369-26f2e4a5ccf7?w=600&q=80');"></div>
+          <div class="card-body">
+            <span class="card-tag">Monitor</span>
+            <h4>SmallHD Focus 5"</h4>
+            <p>On-camera monitor with touchscreen, waveform, and focus peaking. Daylight-visible screen for outdoor shooting.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>See what you're shooting</span></div>
+            <div class="card-price">$399</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+        <div class="card product-card" data-type="accessories">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1628815113969-0487917e8b76?w=600&q=80');"></div>
+          <div class="card-body">
+            <span class="card-tag">Bag</span>
+            <h4>Peak Design Everyday V2 (30L)</h4>
+            <p>The best camera backpack period. Weatherproof, customizable dividers, and looks clean enough for everyday carry.</p>
+            <div class="product-rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>Carry everything</span></div>
+            <div class="card-price">$279</div>
+            <a href="#" class="btn btn-primary">View on Amazon</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section-dark" style="text-align: center; padding: 6rem 2rem;">
+    <div class="container fade-in">
+      <span class="section-label">Need Help Choosing?</span>
+      <h2>Not Sure Where to Start?</h2>
+      <p style="margin: 1rem auto 2.5rem; color: var(--text-muted);">Whether you're building your first kit or upgrading your setup, I've got guides to help you pick the right gear for your budget and workflow.</p>
+      <a href="content.html" class="btn btn-primary">Watch Gear Reviews</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><img src="images/logo-alabaster.png" alt="Eames J"></a>
+        <p>Creative brand at the intersection of music, video, and gear. Building something real, one project at a time.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="content.html">Content</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Content</h4>
+        <ul class="footer-links">
+          <li><a href="content.html">DJ Sets</a></li>
+          <li><a href="content.html">Videos</a></li>
+          <li><a href="content.html">Music</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">SoundCloud</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Eames J LLC. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" aria-label="YouTube">YT</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="SoundCloud">SC</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

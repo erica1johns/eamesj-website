@@ -1,0 +1,41 @@
+EAMES J — IMAGE GUIDE
+=====================
+
+To swap any image, just replace the file with your own
+using the SAME filename. Recommended sizes listed below.
+
+
+HERO BACKGROUNDS (images/hero/)
+-------------------------------
+home-hero.png        — Home page full-screen hero background (1920x1080 or larger)
+about-hero.png       — About page hero background (1920x1080 or larger)
+content-hero.png     — Content page hero background (1920x1080 or larger)
+* Shop page hero currently uses an Unsplash URL — ask Claude to swap it
+
+
+ABOUT PAGE (images/about/)
+--------------------------
+portrait.jpg         — Your portrait/headshot for the bio section (800x1000, vertical)
+philosophy.jpg       — Philosophy section image (800x1000, vertical)
+
+
+CONTENT THUMBNAILS (images/content/)
+------------------------------------
+Name them anything you want, then update the matching
+background-image URL in content.html. Recommended: 600x340px
+
+
+SHOP PRODUCT IMAGES (images/shop/)
+-----------------------------------
+Name them anything you want, then update the matching
+background-image URL in shop.html. Recommended: 600x400px
+
+
+TIPS
+----
+- JPG for photos (smaller file size)
+- PNG for anything with transparency (logos, graphics)
+- Keep images under 500KB each for fast page loads
+- Use free tools like squoosh.app to compress images
+- All images currently using Unsplash URLs will work online
+  but swap them for your own photos when ready

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Content — EAMES J | DJ Sets, Videos, Music</title>
+  <meta name="description" content="Explore Eames J's creative work. DJ sets, music productions, short films, videography, and behind-the-scenes content.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .content-card {
+      cursor: pointer;
+    }
+    .content-card .card-image {
+      aspect-ratio: 16/9;
+      position: relative;
+    }
+    .play-icon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 60px;
+      height: 60px;
+      background: rgba(157, 121, 96, 0.9);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      opacity: 0;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+    .play-icon::after {
+      content: '';
+      display: block;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-width: 10px 0 10px 18px;
+      border-color: transparent transparent transparent var(--black);
+      margin-left: 3px;
+    }
+    .content-card:hover .play-icon {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+    .content-duration {
+      position: absolute;
+      bottom: 0.8rem;
+      right: 0.8rem;
+      background: rgba(0,0,0,0.8);
+      color: var(--white);
+      font-size: 0.75rem;
+      padding: 0.2rem 0.6rem;
+      z-index: 2;
+      font-family: var(--font-main);
+      letter-spacing: 0.05em;
+    }
+    .content-meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 0.8rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .content-meta span {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .featured-video {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16/9;
+      background: var(--dark);
+      background-size: cover;
+      background-position: center;
+      margin-bottom: 2rem;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .featured-video::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 40%, rgba(0,0,0,0.7) 100%);
+    }
+    .featured-video .play-icon {
+      width: 80px;
+      height: 80px;
+      opacity: 0.9;
+    }
+    .featured-video .play-icon::after {
+      border-width: 14px 0 14px 24px;
+    }
+    .featured-video:hover .play-icon {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1.15);
+    }
+    .featured-info {
+      position: absolute;
+      bottom: 2rem;
+      left: 2rem;
+      z-index: 2;
+      color: var(--white);
+    }
+    .featured-info h3 {
+      margin-bottom: 0.5rem;
+    }
+    .featured-info p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav scrolled" id="nav">
+    <a href="index.html" class="nav-logo"><img src="images/logo-alabaster.png" alt="Eames J"></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="content.html" class="active">Content</a></li>
+      <li><a href="resources.html">Resources</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="hero page-hero">
+    <div class="hero-bg" style="background-image: url('images/hero/content-hero.png');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tagline">The Work</span>
+      <h1>Content</h1>
+      <p>DJ sets, music productions, short films, and behind-the-scenes looks at the creative process.</p>
+    </div>
+  </section>
+
+  <!-- Featured -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Featured</span>
+        <h2>Latest Release</h2>
+      </div>
+      <div class="featured-video fade-in" style="background-image: url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1200&q=80');">
+        <div class="play-icon"></div>
+        <div class="featured-info">
+          <span class="card-tag">DJ Set</span>
+          <h3>Late Night Sessions Vol. 1</h3>
+          <p>A deep, moody hour-long mix blending ambient textures with driving rhythms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filters + Content Grid -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="filters fade-in">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="dj-set">DJ Sets</button>
+        <button class="filter-btn" data-filter="video">Videos</button>
+        <button class="filter-btn" data-filter="music">Music</button>
+        <button class="filter-btn" data-filter="behind-scenes">Behind the Scenes</button>
+      </div>
+
+      <div class="grid-3 fade-in" id="contentGrid">
+        <!-- DJ Sets -->
+        <div class="card content-card" data-type="dj-set">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=80');">
+            <div class="play-icon"></div>
+            <span class="content-duration">1:02:30</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">DJ Set</span>
+            <h4>Late Night Sessions Vol. 1</h4>
+            <p>Deep house meets ambient. A moody hour for late nights and long drives.</p>
+            <div class="content-meta">
+              <span>Mar 2026</span>
+              <span>2.4K plays</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card content-card" data-type="dj-set">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1571330735066-03aaa9429d89?w=600&q=80');">
+            <div class="play-icon"></div>
+            <span class="content-duration">45:18</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">DJ Set</span>
+            <h4>Golden Hour Mix</h4>
+            <p>Warm, sun-soaked beats blending lo-fi, jazz, and downtempo electronic.</p>
+            <div class="content-meta">
+              <span>Feb 2026</span>
+              <span>1.8K plays</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card content-card" data-type="dj-set">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=600&q=80');">
+            <div class="play-icon"></div>
+            <span class="content-duration">58:44</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">DJ Set</span>
+            <h4>Warehouse Sessions 003</h4>
+            <p>Raw, driving techno and house. Recorded live at an underground event.</p>
+            <div class="content-meta">
+              <span>Jan 2026</span>
+              <span>3.1K plays</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Videos -->
+        <div class="card content-card" data-type="video">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&q=80');">
+            <div class="play-icon"></div>
+            <span class="content-duration">8:24</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Short Film</span>
+            <h4>The Process — Behind the Lens</h4>
+            <p>A mini-doc exploring what it means to build a creative practice from scratch.</p>
+            <div class="content-meta">
+              <span>Mar 2026</span>
+              <span>5.2K views</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card content-card" data-type="video">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=600&q=80');">
+            <div class="play-icon"></div>
+            <span class="content-duration">12:07</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Brand Film</span>
+            <h4>City in Motion</h4>
+            <p>A visual love letter to urban life. Shot over three days on the Sony A7 IV.</p>
+            <div class="content-meta">
+              <span>Feb 2026</span>
+              <span>8.7K views</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card content-card" data-type="video">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1536240478700-b869070f9279?w=600&q=80');">
+            <div class="play-icon"></div>
+            <span class="content-duration">6:33</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Music Video</span>
+            <h4>Frequencies — Official Visual</h4>
+            <p>The official music video for the single "Frequencies." Directed and shot by Eames J.</p>
+            <div class="content-meta">
+              <span>Jan 2026</span>
+              <span>12K views</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Music -->
+        <div class="card content-card" data-type="music">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600&q=80');">
+            <div class="play-icon"></div>
+            <span class="content-duration">4:12</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Single</span>
+            <h4>Frequencies</h4>
+            <p>Original production. Atmospheric synths over a driving breakbeat. Available on all platforms.</p>
+            <div class="content-meta">
+              <span>Jan 2026</span>
+              <span>6.3K streams</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card content-card" data-type="music">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1511735111819-9a3f7709049c?w=600&q=80');">
+            <div class="play-icon"></div>
+            <span class="content-duration">3:48</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Single</span>
+            <h4>After Hours</h4>
+            <p>A slow-burn electronic track that builds from whisper-quiet pads to a full wall of sound.</p>
+            <div class="content-meta">
+              <span>Dec 2025</span>
+              <span>4.1K streams</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Behind the Scenes -->
+        <div class="card content-card" data-type="behind-scenes">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1598387993441-a364f854c3e1?w=600&q=80');">
+            <div class="play-icon"></div>
+            <span class="content-duration">15:22</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">BTS</span>
+            <h4>Gear Setup Tour 2026</h4>
+            <p>Full walkthrough of my current production setup — cameras, audio, lighting, and editing workflow.</p>
+            <div class="content-meta">
+              <span>Mar 2026</span>
+              <span>9.4K views</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card content-card" data-type="behind-scenes">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&q=80');">
+            <div class="play-icon"></div>
+            <span class="content-duration">10:55</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">BTS</span>
+            <h4>How I Shot "City in Motion"</h4>
+            <p>Full breakdown of the shoot — planning, equipment, settings, and post-production workflow.</p>
+            <div class="content-meta">
+              <span>Feb 2026</span>
+              <span>6.8K views</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card content-card" data-type="behind-scenes">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=600&q=80');">
+            <div class="play-icon"></div>
+            <span class="content-duration">22:10</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">BTS</span>
+            <h4>Making a Beat from Scratch</h4>
+            <p>Start to finish production session. From sound design to final mix in Ableton Live.</p>
+            <div class="content-meta">
+              <span>Jan 2026</span>
+              <span>11K views</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card content-card" data-type="video">
+          <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&q=80');">
+            <div class="play-icon"></div>
+            <span class="content-duration">5:48</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Gear Review</span>
+            <h4>Sony A7 IV — 6 Months Later</h4>
+            <p>An honest long-term review. What I love, what I don't, and who this camera is really for.</p>
+            <div class="content-meta">
+              <span>Dec 2025</span>
+              <span>15K views</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platforms CTA -->
+  <section class="section section-dark" style="text-align: center; padding: 6rem 2rem;">
+    <div class="container fade-in">
+      <span class="section-label">Listen & Watch Everywhere</span>
+      <h2>Find Me On</h2>
+      <p style="margin: 1rem auto 2.5rem; color: var(--text-muted);">DJ sets on SoundCloud. Videos on YouTube. Music on all streaming platforms.</p>
+      <div class="btn-group">
+        <a href="#" class="btn btn-primary">YouTube</a>
+        <a href="#" class="btn btn-outline">SoundCloud</a>
+        <a href="#" class="btn btn-outline">Spotify</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><img src="images/logo-alabaster.png" alt="Eames J"></a>
+        <p>Creative brand at the intersection of music, video, and gear. Building something real, one project at a time.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="content.html">Content</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Content</h4>
+        <ul class="footer-links">
+          <li><a href="content.html">DJ Sets</a></li>
+          <li><a href="content.html">Videos</a></li>
+          <li><a href="content.html">Music</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">SoundCloud</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Eames J LLC. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" aria-label="YouTube">YT</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="SoundCloud">SC</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
